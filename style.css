@@ -31,9 +31,9 @@
 }
 
 button{
-    background:whitesmoke;
+    background:white;
     border: 0;
-    outline: none;
+    outline:none;
     border-radius: 50%;
     cursor: pointer;
     position: absolute;
@@ -41,6 +41,7 @@ button{
     transform: translateY(-50%);
     right: 15px;
 }
+
 
 button img{
     width: 35px;
@@ -51,9 +52,10 @@ button img{
     bottom: -30px;
     color: #fff;
     font-size: 15px;
+    display: none;
 }
 
 ::placeholder{
-    font-size: 10px;
+    font-size: 12px;
 }
 
